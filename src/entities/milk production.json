@@ -1,0 +1,30 @@
+{
+  "name": "MilkProduction",
+  "type": "object",
+  "properties": {
+    "cow_id": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "morning_yield": {
+      "type": "number",
+      "description": "Milk yield in liters (morning)"
+    },
+    "evening_yield": {
+      "type": "number",
+      "description": "Milk yield in liters (evening)"
+    },
+    "total_yield": {
+      "type": "number",
+      "description": "Total daily yield in liters"
+    }
+  },
+  "required": [
+    "cow_id",
+    "date",
+    "total_yield"
+  ]
+}

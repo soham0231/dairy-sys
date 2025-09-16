@@ -1,0 +1,49 @@
+{
+  "name": "Cow",
+  "type": "object",
+  "properties": {
+    "tag_id": {
+      "type": "string",
+      "description": "Unique ear tag ID for the cow"
+    },
+    "name": {
+      "type": "string"
+    },
+    "breed": {
+      "type": "string",
+      "enum": [
+        "Holstein",
+        "Jersey",
+        "Brown Swiss",
+        "Guernsey",
+        "Ayrshire",
+        "Other"
+      ]
+    },
+    "birth_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Milking",
+        "Dry",
+        "Heifer",
+        "Sold",
+        "Deceased"
+      ],
+      "default": "Heifer"
+    },
+    "last_calving_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of the last calving"
+    }
+  },
+  "required": [
+    "tag_id",
+    "breed",
+    "birth_date"
+  ]
+}
